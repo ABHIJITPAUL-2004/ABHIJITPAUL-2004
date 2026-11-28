@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Abhijit Paul - AI ML Engineer, Full Stack Developer, Researcher" />
+</p>
 # ABHIJIT PAUL
 
 ### AI/ML Engineer · Full-Stack Developer · Researcher
